@@ -1,16 +1,22 @@
-## Hi there 👋
+# Good morning, I'm AstroForge35 ✨
 
-<!--
-**AstroForge35/AstroForge35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lifelong learner. Embedded systems developer.
 
-Here are some ideas to get you started:
+> Hey there, I'm a backend developer. Thinking about type systems. Building things with Python. Loves jazz. Native French, learning Lithuanian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly clean code and CLI design.
+
+**What do you do?**
+I'm a embedded systems developer. Turning coffee into commits. Based in Kyiv.
+
+**What are you working on right now?**
+Learning Haskell and TypeScript; Around Kyiv.
+
+**What do you work with?**
+TypeScript, React & Node.js, TypeScript & React, C++ & Python, Perl, TypeScript & Node.js.
+
+**Any fun fact?**
+I still keep a TODO.txt.
+
+_That's all for now — have a great day._
